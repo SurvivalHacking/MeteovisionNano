@@ -1,0 +1,30 @@
+schema_version: "1.0"
+preset:
+  id: "napo-elettronica"
+  name: "Napo Elettronica"
+  version: "0.1.0"
+  description: "Regole maker, rigore tecnico e governance per progetti di elettronica, embedded e IoT."
+requires:
+  speckit_version: "==1.5.1"
+provides:
+  templates:
+    - type: "template"
+      name: "constitution-template"
+      file: "templates/constitution-addendum.md"
+      description: "Principi comuni dei progetti di elettronica"
+      strategy: "append"
+    - type: "template"
+      name: "spec-template"
+      file: "templates/spec-addendum.md"
+      description: "Perimetro, tracciabilita e criteri verificabili"
+      strategy: "append"
+    - type: "template"
+      name: "plan-template"
+      file: "templates/plan-addendum.md"
+      description: "Controlli tecnici proporzionati al perimetro"
+      strategy: "append"
+tags:
+  - "electronics"
+  - "embedded"
+  - "iot"
+  - "maker"

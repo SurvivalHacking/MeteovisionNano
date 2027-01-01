@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "napo-elettronica": {
+      "version": "0.1.0",
+      "source": "local",
+      "manifest_hash": "sha256:6b29102bb6c2acaea75d9c2e7e499e287040632d69e524c5d5778aeb04bfc843",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {},
+      "registered_skills": {},
+      "installed_at": "2027-01-01T15:06:40.094552+00:00"
+    }
+  }
+}

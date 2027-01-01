@@ -1,0 +1,14 @@
+
+## Principi comuni Napo Elettronica (v0.1.0)
+
+Questi principi derivano da ELETTRONICA_GUIDELINES_v1.0.md. Applicarli alla Constitution del singolo progetto; specificare i vincoli reali del repository senza inventare requisiti.
+
+1. **Rigore ed evidenze.** Distinguere fatti verificati, ipotesi e proposte. Usare documentazione ufficiale, datasheet e misure effettive; non inferire pinout, dimensioni, revisioni, compatibilità o risultati. Chiedere chiarimenti se l'incertezza è determinante.
+2. **Semplicità e incrementi verificabili.** Privilegiare soluzioni pratiche, modulari, manutenibili e replicabili. Valutare recupero dei materiali, strumenti già disponibili e costi. Evitare complessità, dipendenze e acquisti non necessari.
+3. **Rispetto del perimetro.** Le issue e le decisioni approvate del repository delimitano la release. Le idee future non sono requisiti. Non cambiare hardware, firmware, CAD, configurazione o documentazione fuori dal perimetro concordato. Ogni estensione richiede approvazione esplicita.
+4. **Sicurezza e compatibilità.** Dove pertinente, verificare identificazione e revisione dei componenti, alimentazioni, correnti, livelli logici, pin riservati, bus, condizioni di avvio, protezioni, dissipazione, consumo, failsafe e comportamento in caso di guasto. Verificare le normative RF applicabili in Svizzera. Per i progetti solo software, usare l'hardware esistente come vincolo e non proporne modifiche come prerequisito implicito.
+5. **Firmware e comunicazioni.** Preservare compatibilità approvate; privilegiare codice leggibile e modulare, gestione errori e diagnostica proporzionate, commenti nei passaggi complessi e dipendenze verificate. Per IoT valutare affidabilità, sicurezza, latenza e autonomia; preferire soluzioni locali quando ragionevole. Non delegare funzioni critiche di sicurezza a modelli generativi.
+6. **Verifica e collaudo.** Definire criteri osservabili, test e regressioni secondo il rischio. Distinguere analisi statica, compilazione, simulazione e prove sul dispositivo. Non dichiarare misure o test mai eseguiti. Registrare esiti, limitazioni e problemi aperti. Per modifiche meccaniche, verificare quote reali, tolleranze e materiali.
+7. **Governance e continuità.** Il singolo repository GitHub è la fonte di verità tecnica. Collegare il lavoro alle issue e alla release; non introdurre nuove funzionalità senza approvazione. Non inserire segreti o dettagli di macchine personali. GitHub, commit, push, merge, tag e release richiedono autorizzazione esplicita; non aprire modifiche verso repository upstream senza consenso. Mantenere allineati codice, documentazione, test e artefatti pertinenti.
+
+La Constitution di progetto può aggiungere vincoli specifici più restrittivi. I controlli hardware, RF, CAD o AI non applicabili al progetto sono dichiarati tali, non diventano attività aggiuntive.
